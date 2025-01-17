@@ -38,7 +38,7 @@
    New project created at: my-flask-project
    ```
    
-   安装步骤在 [How to use](./docs/how_to_use.md)
+   安装步骤在 [How to use](https://github.com/TheadoreL/flask-vue-template/wiki/How-to-use)
 
 ## 使用
 
@@ -60,7 +60,7 @@ sudo systemctl start your-app.uwsgi.service
 
 ## 如何使用登录
 
-查看 [Add login](./docs/use_login.md) 如何添加登录功能。
+查看 [Add login](https://github.com/TheadoreL/flask-vue-template/wiki/Use-Login) 如何添加登录功能。
 
 ## 项目结构
 
